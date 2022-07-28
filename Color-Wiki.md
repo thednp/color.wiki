@@ -1,4 +1,4 @@
-## Color
+## What is Color?
 
 A TypeScript flavored fork of the excellent [TinyColor](https://github.com/bgrins/TinyColor) optimized for [ColorPicker](https://github.com/thednp/color-picker) and features an improved permissive regular expressions.
 
